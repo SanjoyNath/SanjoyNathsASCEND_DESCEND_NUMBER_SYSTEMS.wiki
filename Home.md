@@ -1,1 +1,0 @@
-Welcome to the SanjoyNathsASCEND_DESCEND_NUMBER_SYSTEMS wiki!
