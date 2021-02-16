@@ -1,5 +1,5 @@
 This is the Shor Description of the Data formats Generated here
-
+![https://github.com/SanjoyNath/SanjoyNathsASCEND_DESCEND_NUMBER_SYSTEMS/blob/main/SORTED_NATURAL_NUMBERS_AS_PER_DICTIONARY_ORDERS_OF_SANJOY_NATH_ASCEND_DESCEND_NUMBERS.bmp](https://github.com/SanjoyNath/SanjoyNathsASCEND_DESCEND_NUMBER_SYSTEMS/blob/main/SORTED_NATURAL_NUMBERS_AS_PER_DICTIONARY_ORDERS_OF_SANJOY_NATH_ASCEND_DESCEND_NUMBERS.bmp)
 
 
 
